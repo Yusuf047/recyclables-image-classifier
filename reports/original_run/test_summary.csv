@@ -1,0 +1,5 @@
+metric,estimate,ci_low,ci_high
+accuracy,0.7329,0.7086,0.7564
+macro_precision,0.7545,0.7316,0.7775
+macro_recall,0.7302,0.7061,0.7537
+macro_f1,0.7342,0.7099,0.7575

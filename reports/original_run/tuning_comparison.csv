@@ -1,0 +1,7 @@
+experiment,change,epochs_run,best_epoch,validation_accuracy,validation_macro_f1,change_vs_baseline
+Baseline,CNN-3 unchanged,50,45,0.7431,0.7452,0.0000
+Lighter augmentation,Horizontal flip only,50,45,0.7366,0.7375,-0.0077
+Adam,Adam instead of RMSprop,50,49,0.7301,0.7294,-0.0158
+Learning rate,0.0005 instead of 0.001,50,44,0.7057,0.7069,-0.0384
+Batch normalisation,Added after each convolution,16,8,0.6976,0.6958,-0.0494
+Higher dropout,0.5 instead of 0.3,32,24,0.6911,0.6903,-0.0549

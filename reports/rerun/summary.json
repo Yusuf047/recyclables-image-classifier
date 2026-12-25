@@ -1,0 +1,25 @@
+{
+  "architecture": "cnn3_depth",
+  "seed": 42,
+  "parameters": 110663,
+  "files_audited": 4407,
+  "images_after_cleaning": 4392,
+  "split": {
+    "train": 2459,
+    "validation": 615,
+    "test": 1318
+  },
+  "epochs_run": 50,
+  "best_epoch": 49,
+  "validation_macro_f1": 0.7261,
+  "test_accuracy": 0.7276,
+  "test_macro_f1": 0.7288,
+  "test_macro_f1_95pct_bootstrap": [
+    0.7032,
+    0.7517
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "tensorflow": "2.22.1"
+  }
+}

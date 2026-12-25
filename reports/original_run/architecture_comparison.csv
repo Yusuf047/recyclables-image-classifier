@@ -1,0 +1,6 @@
+model,change,parameters,epochs_run,best_epoch,stopped_by,validation_accuracy,validation_macro_f1
+CNN-1 Reference,Reference,28615,50,45,Epoch limit,0.6911,0.6897
+CNN-2 Width,More filters,93063,28,20,Early stopping,0.6374,0.6341
+CNN-3 Depth,Third convolutional block,110663,50,45,Epoch limit,0.7431,0.7452
+CNN-4 Kernel,5x5 kernels,62919,50,46,Epoch limit,0.6976,0.6952
+CNN-5 Flatten,Flatten instead of global pooling,25710535,16,8,Early stopping,0.7187,0.7173
